@@ -1,0 +1,10 @@
+{
+  "name": "RGB Stacked Waveform",
+  "icon": "\ud83e\udd5e",
+  "group": "Test & Measurement",
+  "subGroup": "Video Scopes",
+  "description": "Vertically stacked R, G, B waveform monitor sharing a horizontal timebase for isolated channel level analysis.",
+  "app": "APK:Softapps/TEST/TEST.VIDEO.RgbStacked/index.html",
+  "topic": "APK.audio/Test/RgbStacked",
+  "autostart": false
+}

@@ -1,0 +1,11 @@
+{
+  "name": "test-video-rgbstacked",
+  "version": "1.0.0",
+  "description": "RGB Stacked Waveform softapp for APK.audio",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "author": "Anthony Kuzub",
+  "license": "MIT"
+}
